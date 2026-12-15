@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Media pembelajaran database dan PHP Native untuk siswa RPL.">
+    <title>Database Learning | Belajar Database</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="#beranda" class="logo">database<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#beranda">Beranda</a>
+                <a href="#materi">Materi</a>
+                <a href="#tentang">Tentang</a>
+            </nav>
+    </header>
+
+    <main>
+        <section class="hero section-padding" id="beranda">
+            <div class="container hero-grid">
+                <div class="hero-text">
+
+                    <h1>Database mulai dari praktik.</h1>
+
+                    <p>
+                        Dari membuka Laragon sampai tabel saling terhubung,
+                        semua dibahas lewat alur yang bisa langsung dicoba.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#materi" class="primary-button">Lihat alur materi <span>↓</span></a>
+                        <a href="#tentang" class="secondary-button">Tentang catatan ini</a>
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+                    <div class="visual-top">
+                        <span class="visual-label">PRAKTIKUM DATABASE</span>
+                    </div>
+
+                    <div class="laragon-image">
+                        <img src="assets/images/laragon.jpg" alt="Tampilan aplikasi Laragon">
+                    </div>
+
+                    <div class="visual-bottom">
+                        <div>
+                            <span class="visual-caption">LINGKUNGAN LOKAL</span>
+                            <strong>Laragon & phpMyAdmin</strong>
+                        </div>
+                        <span class="visual-icon">↗</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="materials section-padding" id="materi">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">Urutan pengerjaan</span>
+                        <h2>Kerjakan satu bagian, lalu lanjut.</h2>
+                    </div>
+                    <p>
+                        Materi ini tidak perlu dibaca sekaligus.
+                        Mulai dari lingkungan server, baru masuk ke tabel dan aplikasi.
+                    </p>
+                </div>
+
+                <div class="materials-grid">
+                    <a href="#bab1" class="material-card">
+                        <span class="card-number">01 — MULAI</span>
+                        <div class="card-icon">01</div>
+                        <h3>Persiapan Database</h3>
+                        <p>Mengenal Laragon, menjalankan server lokal, dan membuka phpMyAdmin.</p>
+                        <span class="card-link">Buka bagian <b>→</b></span>
+                    </a>
+
+                    <a href="#bab2" class="material-card">
+                        <span class="card-number">02 — SUSUN</span>
+                        <div class="card-icon">02</div>
+                        <h3>Membuat Tabel</h3>
+                        <p>Memahami tabel admin dan siswa sebagai tempat penyimpanan data.</p>
+                        <span class="card-link">Buka bagian <b>→</b></span>
+                    </a>
+
+                    <a href="#bab3" class="material-card">
+                        <span class="card-number">03 — MASUK</span>
+                        <div class="card-icon">03</div>
+                        <h3>Login dan Register</h3>
+                        <p>Mengenal proses autentikasi pengguna dan koneksi database.</p>
+                        <span class="card-link">Buka bagian <b>→</b></span>
+                    </a>
+
+                    <a href="#bab4" class="material-card">
+                        <span class="card-number">04 — OLAH</span>
+                        <div class="card-icon">04</div>
+                        <h3>Pengelolaan Data</h3>
+                        <p>Mempelajari Create, Read, Update, dan Delete pada data siswa.</p>
+                        <span class="card-link">Buka bagian <b>→</b></span>
+                    </a>
+
+                    <a href="#bab5" class="material-card">
+                        <span class="card-number">05 — BATASI</span>
+                        <div class="card-icon">05</div>
+                        <h3>Multi User Level</h3>
+                        <p>Mengenal perbedaan hak akses admin dan member.</p>
+                        <span class="card-link">Buka bagian <b>→</b></span>
+                    </a>
+
+                    <a href="#bab6" class="material-card">
+                        <span class="card-number">06 — HUBUNGKAN</span>
+                        <div class="card-icon">06</div>
+                        <h3>Relasi Antar Tabel</h3>
+                        <p>Menghubungkan tabel siswa dengan tabel jurusan.</p>
+                        <span class="card-link">Buka bagian <b>→</b></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="lessons section-padding">
+            <div class="container">
+                <div class="section-heading lesson-heading">
+                    <div>
+                        <span class="eyebrow">Catatan saat praktik</span>
+                        <h2>Yang perlu diingat, yang perlu dikerjakan.</h2>
+                    </div>
+                    <p>
+                        Gunakan urutan ini seperti checklist modul.
+                        Hentikan dulu jika hasilnya belum sesuai langkah.
+                    </p>
+                </div>
+
+                <article class="lesson-section" id="bab1">
+                    <div class="lesson-index">01</div>
+                    <div class="lesson-content">
+                        <span class="lesson-category">PERSIAPAN PRAKTIKUM</span>
+                        <h2>Persiapan Database dengan Laragon</h2>
+                        <p>
+                            Laragon merupakan lingkungan pengembangan lokal
+                            yang digunakan untuk menjalankan aplikasi web
+                            di komputer. Dalam praktikum ini, Laragon
+                            digunakan untuk menjalankan server sebelum
+                            mengelola database.
+                        </p>
+
+                        <h3>Langkah persiapan</h3>
+                        <ol>
+                            <li>Buka aplikasi Laragon.</li>
+                            <li>Pastikan versi yang digunakan sesuai petunjuk praktikum, yaitu 7.4.xx.</li>
+                            <li>Klik tombol Start All untuk menjalankan layanan.</li>
+                            <li>Klik tombol Database untuk membuka phpMyAdmin.</li>
+                            <li>Masuk menggunakan akun yang ditentukan dalam modul praktikum.</li>
+                            <li>Pilih database yang akan digunakan dan buka menu SQL jika diperlukan.</li>
+                        </ol>
+
+                        <div class="lesson-note">
+                            <strong>Catatan praktikum</strong>
+                            <p>
+                                Modul menggunakan lingkungan Laragon dan
+                                phpMyAdmin untuk persiapan pengelolaan database.
+                                Ikuti konfigurasi sesuai komputer dan petunjuk guru.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="lesson-section" id="bab2">
+                    <div class="lesson-index">02</div>
+                    <div class="lesson-content">
+                        <span class="lesson-category">STRUKTUR DATABASE</span>
+                        <h2>Mengenal Tabel Admin dan Siswa</h2>
+                        <p>
+                            Tabel digunakan untuk menyimpan data dalam
+                            database. Pada praktikum pertama, tabel admin
+                            digunakan dalam proses login dan register,
+                            sedangkan tabel siswa digunakan untuk
+                            menyimpan data siswa.
+                        </p>
+
+                        <h3>Fungsi tabel</h3>
+                        <div class="info-grid">
+                            <div class="info-box">
+                                <span>01</span>
+                                <h3>Tabel Admin</h3>
+                                <p>Menyimpan informasi akun pengguna untuk proses autentikasi.</p>
+                            </div>
+                            <div class="info-box">
+                                <span>02</span>
+                                <h3>Tabel Siswa</h3>
+                                <p>Menyimpan informasi siswa yang dikelola melalui aplikasi.</p>
+                            </div>
+                        </div>
+
+                        <h3>Hal yang perlu dipahami</h3>
+                        <ul>
+                            <li>Database menjadi tempat penyimpanan data.</li>
+                            <li>Tabel menyimpan data berdasarkan struktur kolom.</li>
+                            <li>Setiap kolom memiliki nama dan tipe data.</li>
+                            <li>Data dapat dikelola melalui aplikasi PHP Native.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="lesson-section" id="bab3">
+                    <div class="lesson-index">03</div>
+                    <div class="lesson-content">
+                        <span class="lesson-category">AUTENTIKASI PENGGUNA</span>
+                        <h2>Login, Register, dan Logout</h2>
+                        <p>
+                            Autentikasi adalah proses untuk mengenali
+                            pengguna yang ingin masuk ke aplikasi.
+                            Pada praktikum PHP Native, proses ini
+                            melibatkan halaman register, login,
+                            dashboard, dan logout.
+                        </p>
+
+                        <h3>Bagian halaman autentikasi</h3>
+                        <div class="file-list">
+                            <div><strong>config.php</strong><span>Pengaturan koneksi database.</span></div>
+                            <div><strong>index.php</strong><span>Halaman login.</span></div>
+                            <div><strong>register.php</strong><span>Halaman pendaftaran akun.</span></div>
+                            <div><strong>dashboard.php</strong><span>Halaman setelah pengguna masuk.</span></div>
+                            <div><strong>logout.php</strong><span>Proses keluar dari akun.</span></div>
+                        </div>
+
+                        <h3>Alur autentikasi</h3>
+                        <div class="process-flow">
+                            <div>Register</div>
+                            <span>→</span>
+                            <div>Login</div>
+                            <span>→</span>
+                            <div>Dashboard</div>
+                            <span>→</span>
+                            <div>Logout</div>
+                        </div>
+
+                        <div class="lesson-note">
+                            <strong>Perhatikan</strong>
+                            <p>
+                                Setiap halaman memiliki fungsi berbeda.
+                                Koneksi database diperlukan agar aplikasi
+                                dapat membaca dan menyimpan data akun.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="lesson-section" id="bab4">
+                    <div class="lesson-index">04</div>
+                    <div class="lesson-content">
+                        <span class="lesson-category">PENGELOLAAN DATA</span>
+                        <h2>CRUD Data Siswa</h2>
+                        <p>
+                            CRUD merupakan singkatan dari Create, Read,
+                            Update, dan Delete. Keempat operasi ini
+                            digunakan untuk mengelola data siswa melalui
+                            aplikasi.
+                        </p>
+
+                        <div class="crud-list">
+                            <div>
+                                <span>C</span>
+                                <div><strong>Create</strong><p>Menambahkan data siswa baru.</p></div>
+                            </div>
+                            <div>
+                                <span>R</span>
+                                <div><strong>Read</strong><p>Menampilkan data siswa yang tersimpan.</p></div>
+                            </div>
+                            <div>
+                                <span>U</span>
+                                <div><strong>Update</strong><p>Mengubah informasi data siswa.</p></div>
+                            </div>
+                            <div>
+                                <span>D</span>
+                                <div><strong>Delete</strong><p>Menghapus data siswa dari database.</p></div>
+                            </div>
+                        </div>
+
+                        <h3>File pengelolaan siswa</h3>
+                        <div class="file-list">
+                            <div><strong>create.php</strong><span>Menambahkan data.</span></div>
+                            <div><strong>index.php</strong><span>Menampilkan data.</span></div>
+                            <div><strong>update.php</strong><span>Mengubah data.</span></div>
+                            <div><strong>delete.php</strong><span>Menghapus data.</span></div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="lesson-section" id="bab5">
+                    <div class="lesson-index">05</div>
+                    <div class="lesson-content">
+                        <span class="lesson-category">HAK AKSES PENGGUNA</span>
+                        <h2>Login Multi User Level</h2>
+                        <p>
+                            Multi User Level digunakan untuk membedakan
+                            hak akses pengguna berdasarkan level akun.
+                            Pada modul praktikum, terdapat dua level,
+                            yaitu admin dan member.
+                        </p>
+
+                        <h3>Menambahkan level pengguna</h3>
+                        <p>
+                            Modul praktikum meminta penambahan kolom
+                            bernama level pada tabel admin dengan tipe
+                            ENUM yang berisi admin dan member.
+                        </p>
+
+                        <div class="role-grid">
+                            <div class="role-card">
+                                <span class="role-tag">ADMIN</span>
+                                <h3>Administrator</h3>
+                                <p>Memiliki hak untuk mengelola data melalui operasi CRUD.</p>
+                                <ul>
+                                    <li>Melihat data</li>
+                                    <li>Menambah data</li>
+                                    <li>Mengubah data</li>
+                                    <li>Menghapus data</li>
+                                </ul>
+                            </div>
+                            <div class="role-card">
+                                <span class="role-tag member-tag">MEMBER</span>
+                                <h3>Member</h3>
+                                <p>Memiliki akses untuk membaca dan melihat data.</p>
+                                <ul>
+                                    <li>Melihat data</li>
+                                    <li>Membaca informasi</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <h3>Struktur folder</h3>
+                        <pre class="code-display"><code>project/
+├── admin/
+│   ├── dashboard.php
+│   ├── siswa/
+│   └── guru/
+│
+├── member/
+│   ├── dashboard.php
+│   ├── siswa/
+│   └── guru/</code></pre>
+
+                        <div class="lesson-note">
+                            <strong>Perbedaan utama</strong>
+                            <p>
+                                Admin memiliki akses CRUD, sedangkan
+                                member hanya memiliki akses Read sesuai
+                                modul praktikum.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="lesson-section" id="bab6">
+                    <div class="lesson-index">06</div>
+                    <div class="lesson-content">
+                        <span class="lesson-category">HUBUNGAN ANTAR TABEL</span>
+                        <h2>Relasi Antar Tabel</h2>
+                        <p>
+                            Relasi antar tabel digunakan untuk
+                            menghubungkan data yang saling berkaitan.
+                            Pada modul ketiga, tabel siswa dihubungkan
+                            dengan tabel jurusan.
+                        </p>
+
+                        <h3>Persiapan relasi</h3>
+                        <ol>
+                            <li>Buat tabel jurusan pada database.</li>
+                            <li>Hapus kolom jurusan yang sebelumnya ada pada tabel siswa.</li>
+                            <li>Tambahkan kolom id_jurusan pada tabel siswa.</li>
+                            <li>Hubungkan id_jurusan pada tabel siswa dengan id_jurusan pada tabel jurusan.</li>
+                            <li>Atur hubungan tabel melalui fitur Designer di phpMyAdmin sesuai modul.</li>
+                            <li>Sesuaikan form tambah dan edit siswa agar menggunakan pilihan jurusan.</li>
+                        </ol>
+
+                        <h3>Gambaran hubungan tabel</h3>
+                        <div class="relation-diagram">
+                            <div class="relation-table">
+                                <strong>TABEL JURUSAN</strong>
+                                <span>id_jurusan</span>
+                                <span>nama_jurusan</span>
+                            </div>
+                            <div class="relation-connector">
+                                <span>1</span>
+                                <div></div>
+                                <span>N</span>
+                            </div>
+                            <div class="relation-table">
+                                <strong>TABEL SISWA</strong>
+                                <span>id_siswa</span>
+                                <span>nama_siswa</span>
+                                <span>id_jurusan</span>
+                            </div>
+                        </div>
+
+                        <p>
+                            Gambaran tersebut menunjukkan bahwa satu
+                            jurusan dapat terhubung dengan beberapa
+                            data siswa. Kolom id_jurusan menjadi
+                            penghubung antara kedua tabel.
+                        </p>
+
+                        <div class="lesson-note">
+                            <strong>Foreign Key</strong>
+                            <p>
+                                Foreign Key merupakan kolom yang
+                                menghubungkan suatu tabel dengan tabel
+                                lain. Pada praktikum ini, relasi dibuat
+                                melalui kolom id_jurusan.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="lesson-section final-lesson" id="bab7">
+                    <div class="lesson-index">07</div>
+                    <div class="lesson-content">
+                        <span class="lesson-category">RANGKUMAN</span>
+                        <h2>Kesimpulan Pembelajaran</h2>
+                        <p>
+                            Dari seluruh materi, kita dapat memahami
+                            bahwa database merupakan bagian penting
+                            dalam pengembangan aplikasi web. Database
+                            membantu aplikasi menyimpan, membaca,
+                            mengubah, dan mengelola informasi.
+                        </p>
+
+                        <div class="summary-list">
+                            <div><span>01</span> Persiapan server lokal menggunakan Laragon.</div>
+                            <div><span>02</span> Pengenalan tabel admin dan siswa.</div>
+                            <div><span>03</span> Proses autentikasi pengguna.</div>
+                            <div><span>04</span> Pengelolaan data menggunakan CRUD.</div>
+                            <div><span>05</span> Pembagian hak akses admin dan member.</div>
+                            <div><span>06</span> Menghubungkan tabel siswa dan jurusan.</div>
+                        </div>
+
+                        <a href="#beranda" class="primary-button">Kembali ke atas ↑</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="about section-padding" id="tentang">
+            <div class="container about-grid">
+                <div>
+                    <span class="eyebrow">TENTANG WEBSITE</span>
+                    <h2>Dicatat untuk dipraktikkan.</h2>
+                </div>
+                <div class="about-text">
+                    <p>
+                        Website ini merangkum materi database untuk siswa RPL
+                        agar proses praktik PHP Native lebih mudah diikuti.
+                    </p>
+                    <p>
+                        Urutannya mengikuti modul: persiapan database,
+                        autentikasi, CRUD, hak akses, dan relasi tabel.
+                    </p>
+                    <span class="about-signature">DATABASE LEARNING — RPL</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a href="#beranda" class="logo">database<span>.</span></a>
+            <p>Catatan praktik Database dan PHP Native untuk kelas RPL.</p>
+            <span>© 2026 Database Learning</span>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
